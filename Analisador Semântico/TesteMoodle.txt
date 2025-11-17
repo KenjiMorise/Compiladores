@@ -1,0 +1,9 @@
+algoritmo semântico ;
+var
+  a : inteiro ;
+  b : real ;
+  d : inteiro ;
+  d : real ;
+inicio 
+   a = b + c ;
+fimalgoritmo

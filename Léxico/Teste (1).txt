@@ -1,0 +1,28 @@
+nome_do_aluno <- "JosedaSilva" + "ASSD"
+sinalizador <- FALSO
+matriz [ 3 , 9 ] <- a / 4 - 5
+5 MOD 3 
+5 % 3
+5 ^ 3
+5 = 5
+5 <> 7
+nao VERDADEIRO = FALSO
+escreva ( a )
+leia ( a )
+var a : 
+se ( x ) entao 
+fimse
+para j de 10 ate 1 faca
+fimpara
+enquanto j <= 10 faca
+fimenquanto
+repita
+j <- j - 1
+ate j < 1
+procedimento soma
+fimprocedimento
+Abs ( a + 1 )
+Exp ( 3 , 2 )
+Quad ( a + 1 )
+RaizQ ( a + 1 )
+Rand

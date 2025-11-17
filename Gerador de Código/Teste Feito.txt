@@ -1,0 +1,35 @@
+algoritmo "Teste"
+var
+   i, num, soma: inteiro
+   opcao: caractere
+inicio
+   escreval("Digite um numero e sera feita a soma dos pares ateh ele: ")
+   leia(num)
+   soma <- 0
+
+   para i de 1 ate num faca
+      se i % 2 = 0 entao
+         soma <- soma + i
+      fimse
+   fimpara
+
+   escreval("A soma dos numeros pares ateh %d eh: %d ", num , soma)
+
+   escreval("Deseja repetir o calculo? (S/N)")
+   leia(opcao)
+   enquanto opcao = 'S' faca
+      escreval("Digite um novo numero: ")
+      leia(num)
+      soma <- 0
+
+      para i de 1 ate num faca
+         se i % 2 = 0 entao
+            soma <- soma + i
+         fimse
+      fimpara
+
+      escreval("A soma dos numeros pares ateh %d eh: %d", num , soma)
+      escreval("Deseja repetir o calculo? (S/N)")
+      leia(opcao)
+   fimenquanto
+   fimalgoritmo

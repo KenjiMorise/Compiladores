@@ -1,0 +1,14 @@
+algoritmo semântico;
+var
+  a : inteiro ;
+  b : inteiro ;
+  c : inteiro ;
+  g : inteiro ;
+  g : real ;
+  exp : inteiro;
+  real: inteiro ; 
+inicio
+   a = b + c + d;
+   b = a / c;
+   a = exp(f) + e; 
+fimalgoritmo
